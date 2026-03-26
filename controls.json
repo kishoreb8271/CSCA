@@ -1,0 +1,20 @@
+{
+  "S3": [
+    {
+      "id": "IT-AC-17-b",
+      "question": "Are networking devices configured to restrict OUTBOUND traffic?",
+      "attribute": "NIST 800-53 IA-4",
+      "artifact_required": "Network diagram depicting OUTBOUND connections",
+      "remediation": "Configure Security Groups/NACLs to restrict egress to known IPs."
+    }
+  ],
+  "Database": [
+    {
+      "id": "IT-AC-01-a",
+      "question": "Are the access roles and their functions defined for the IT System?",
+      "attribute": "Access Control Principles",
+      "artifact_required": "IAM Policy export or Role definition document",
+      "remediation": "Define granular RBAC roles for database clusters."
+    }
+  ]
+}
